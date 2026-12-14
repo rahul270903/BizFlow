@@ -362,11 +362,5 @@ python manage.py test
 
 ---
 
-## 📚 Technical Interview Preparation Guide
-For a deep-dive technical defense of the architectural decisions, database trade-offs, and concurrency strategies implemented in BizFlow, consult:
-📄 **[interview-preparation.md](file:///d:/BIZFLOW/interview-preparation.md)**
-
----
-
 ## 📄 License
 This project is open-source under the [MIT License](LICENSE).
